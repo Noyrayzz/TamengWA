@@ -1,0 +1,6 @@
+{
+  "name": "TamengWA — Perisai Grup WA Keluarga & RT/RW",
+  "description": "Pemeriksa cepat screenshot WhatsApp, file .apk mencurigakan, stiker QRIS palsu, poster hoaks bansos, pesan teks, dan voice note penipuan untuk melindungi keluarga dan lansia Indonesia.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
